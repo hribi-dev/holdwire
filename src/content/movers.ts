@@ -108,9 +108,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/CryptoHayes",
     focus: ["Macro", "Bitcoin", "Ethereum"],
     take: {
-      date: "2026-11-17",
-      text: "Posted on X that four tokens, ETH, ZEC, NEAR and Venice's VVV, which he called the \"Four Horsemen\", would rise before the AI bubble ends, and set price targets for each while calling his conviction limited and his positions small to medium. In earlier essays he has argued that an AI-bubble burst would lead central banks to print money, which he expects to lift bitcoin after an initial drop.",
-      source: { name: "BeInCrypto via Yahoo Finance", url: "https://finance.yahoo.com/markets/crypto/articles/arthur-hayes-says-4-crypto-022533613.html" },
+      date: "2026-11-20",
+      text: "As bitcoin fell towards $55,000, posted on X that traders should resist trying to pick the bottom and instead buy higher, with more conviction, once a government and central-bank \"bailout\" begins. A day earlier he said he had taken a loss on his \"Four Horsemen\" picks after the Anthropic IPO.",
+      source: { name: "Bitcoin.com News", url: "https://news.bitcoin.com/market-updates/bitcoin-sinks-below-56k-as-arthur-hayes-says-wait-for-the-bailout/" },
     },
   },
   lee: {
@@ -135,6 +135,11 @@ export const PEOPLE: Record<PersonId, Person> = {
     handle: "@LynAldenContact",
     profileUrl: "https://x.com/LynAldenContact",
     focus: ["Macro", "Gold", "Bitcoin"],
+    take: {
+      date: "2026-11-21",
+      text: "Posted on X that bitcoin had fallen 56% and suggested checking back in two to three years, during the next upswing in liquidity and the manufacturing (PMI) cycle.",
+      source: { name: "ChainCatcher", url: "https://www.chaincatcher.com/en/article/2307005" },
+    },
   },
   pal: {
     name: "Raoul Pal",
@@ -179,6 +184,24 @@ export type MoverEvent = {
 export const MOVERS_REVIEWED_BY: string | null = PAGE_REVIEWS.movers;
 
 export const EVENTS: MoverEvent[] = [
+  {
+    slug: "saylor-remember-why-you-bought-2026-11",
+    person: "saylor",
+    platform: "X",
+    postedAt: "2026-11-20T17:11:41Z",
+    precision: "minute",
+    postUrl: "https://x.com/saylor/status/2123826627759264099",
+    summary: "As bitcoin slid towards $60,000, Saylor posted a four-word message to holders: \"Remember why you ₿ought.\" He gave no new price target.",
+    assets: ["BTC", "MSTR"],
+    hlCoin: "BTC",
+    reported: "Bitcoin.com News headlined that bitcoin retook $60,000 after the post, but its report did not say the post caused the move. Bitcoin kept falling to about $55,250 early on 21 November before rebounding; CoinDesk put the rebound down to forced selling easing. Strategy shares lost about 30% that week, according to CEO Economy.",
+    lesson: "A rallying call from a big holder can arrive near a turning point without causing it. Here the low came about 11 hours after the post, and analysts credited the bounce to liquidations running out.",
+    sources: [
+      { name: "Bitcoin.com News", url: "https://news.bitcoin.com/market-updates/bitcoin-retakes-60k-after-michael-saylors-4-word-message-to-holders" },
+      { name: "CoinDesk", url: "https://www.coindesk.com/markets/2026/11/21/bitcoin-bounces-9-from-two-year-low-to-retake-usd60-000-as-traders-eye-monday-s-stock-open" },
+      { name: "CEO Economy", url: "https://ceoeconomy.com/article/crypto-week-in-review-nov-21-2026" },
+    ],
+  },
   {
     slug: "saylor-bitcoin-foundation-strategy-2026-11",
     person: "saylor",

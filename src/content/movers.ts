@@ -185,6 +185,23 @@ export const MOVERS_REVIEWED_BY: string | null = PAGE_REVIEWS.movers;
 
 export const EVENTS: MoverEvent[] = [
   {
+    slug: "saylor-dots-arent-done-2026-11",
+    person: "saylor",
+    platform: "X",
+    postedAt: "2026-11-22T13:11:04Z",
+    precision: "minute",
+    postUrl: "https://x.com/saylor/status/2124490849811857441",
+    summary: "On Sunday, Saylor posted \"The dots aren't done.\" with Strategy's bitcoin purchase tracker. A similar weekend post on 8 November (\"Connecting the dots\") came before a purchase disclosure, crypto.news noted.",
+    assets: ["BTC", "MSTR"],
+    hlCoin: "BTC",
+    reported: "crypto.news read the post as a hint at another Strategy purchase but did not report a price reaction. Bitcoin was near $60,400 that day, about 20% below Strategy's average cost of $75,452, the outlet said; Strategy last disclosed holdings of 850,849 BTC as of 15 November.",
+    lesson: "A tracker post hints at buying, but the size only becomes clear in the filing. Strategy's recent weekly buys, such as 485 BTC in mid-November, were small next to daily bitcoin trading volume.",
+    sources: [
+      { name: "crypto.news", url: "https://crypto.news/michael-saylor-strategy-bitcoin-buy-hint-november-2026/" },
+      { name: "Strategy", url: "https://www.strategy.com/press/strategy-acquires-485-btc-and-repurchases-228-million-of-strc_11-16-2026" },
+    ],
+  },
+  {
     slug: "saylor-remember-why-you-bought-2026-11",
     person: "saylor",
     platform: "X",

@@ -80,9 +80,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/saylor",
     focus: ["Bitcoin"],
     take: {
-      date: "2026-11-20",
-      text: "During the November sell-off, posted on X that bitcoin is the foundation of everything Strategy does, arguing that its supply does not grow with demand, so its long-run inflation rate is zero. Strategy shares were down about 1.9% that day, Crypto Economy reported, as critics questioned the company's finances.",
-      source: { name: "Crypto Economy", url: "https://crypto-economy.com/saylor-defends-bitcoins-value-as-strategy-shares-decline-and-criticism-grows/" },
+      date: "2026-11-23",
+      text: "After posting \"The dots aren't done\" on Sunday, disclosed that Strategy bought 457 BTC for about $29.6 million at an average of $64,898, taking its holdings to 851,305 BTC at an average cost of $75,446, according to The Block. The purchase was funded by selling MSTR shares.",
+      source: { name: "The Block", url: "https://www.theblock.co/news/business/2026-11-23-the-dots-arent-done-michael-saylor-bitcoin-444907" },
     },
   },
   schiff: {
@@ -94,9 +94,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/PeterSchiff",
     focus: ["Gold", "Macro", "Bitcoin"],
     take: {
-      date: "2026-11-18",
-      text: "As gold fell to a 14-month low, posted on X that gold traders are wrong to price in the Fed's biggest inflation fight since the Volcker era, warning that such a campaign would hit stocks, bonds and real estate and cause a financial crisis worse than 2008.",
-      source: { name: "BeInCrypto via Mitrade", url: "https://www.mitrade.com/au/insights/commodity-analysis/precious-metal/beincrypto-XAUUSD-202611191005" },
+      date: "2026-11-22",
+      text: "On his podcast, said Strategy is \"about to blow up\", arguing that the rising yield on its STRC preferred shares makes raising new money more expensive. Strategy's bitcoin was about 22% below its average cost at the time, BeInCrypto reported; the company says its cash reserve covers about 3.4 years of dividend payments.",
+      source: { name: "BeInCrypto via Yahoo Finance", url: "https://finance.yahoo.com/markets/crypto/articles/strategys-bitcoin-stack-22-underwater-050628958.html" },
     },
   },
   hayes: {
@@ -108,9 +108,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/CryptoHayes",
     focus: ["Macro", "Bitcoin", "Ethereum"],
     take: {
-      date: "2026-11-20",
-      text: "As bitcoin fell towards $55,000, posted on X that traders should resist trying to pick the bottom and instead buy higher, with more conviction, once a government and central-bank \"bailout\" begins. A day earlier he said he had taken a loss on his \"Four Horsemen\" picks after the Anthropic IPO.",
-      source: { name: "Bitcoin.com News", url: "https://news.bitcoin.com/market-updates/bitcoin-sinks-below-56k-as-arthur-hayes-says-wait-for-the-bailout/" },
+      date: "2026-11-23",
+      text: "Warned that continued weakness in tech shares could send bitcoin back towards $55,000, and towards $50,000 if Nasdaq selling persists, crypto.news reported. On X he called a 5% drop in Korea's KOSPI \"Not a great start to the week.\"",
+      source: { name: "crypto.news", url: "https://crypto.news/bitcoin-price-reclaims-61k-arthur-hayes-warns-of-50k/" },
     },
   },
   lee: {
@@ -194,11 +194,12 @@ export const EVENTS: MoverEvent[] = [
     summary: "On Sunday, Saylor posted \"The dots aren't done.\" with Strategy's bitcoin purchase tracker. A similar weekend post on 8 November (\"Connecting the dots\") came before a purchase disclosure, crypto.news noted.",
     assets: ["BTC", "MSTR"],
     hlCoin: "BTC",
-    reported: "crypto.news read the post as a hint at another Strategy purchase but did not report a price reaction. Bitcoin was near $60,400 that day, about 20% below Strategy's average cost of $75,452, the outlet said; Strategy last disclosed holdings of 850,849 BTC as of 15 November.",
+    reported: "crypto.news read the post as a hint at another Strategy purchase but did not report a price reaction. Bitcoin was near $60,400 that day, about 20% below Strategy's average cost of $75,452, the outlet said; Strategy last disclosed holdings of 850,849 BTC as of 15 November. Its filing the next day confirmed a purchase of 457 BTC for about $29.6 million, The Block reported.",
     lesson: "A tracker post hints at buying, but the size only becomes clear in the filing. Strategy's recent weekly buys, such as 485 BTC in mid-November, were small next to daily bitcoin trading volume.",
     sources: [
       { name: "crypto.news", url: "https://crypto.news/michael-saylor-strategy-bitcoin-buy-hint-november-2026/" },
       { name: "Strategy", url: "https://www.strategy.com/press/strategy-acquires-485-btc-and-repurchases-228-million-of-strc_11-16-2026" },
+      { name: "The Block", url: "https://www.theblock.co/news/business/2026-11-23-the-dots-arent-done-michael-saylor-bitcoin-444907" },
     ],
   },
   {

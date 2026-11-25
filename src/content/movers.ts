@@ -108,9 +108,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/CryptoHayes",
     focus: ["Macro", "Bitcoin", "Ethereum"],
     take: {
-      date: "2026-11-23",
-      text: "Warned that continued weakness in tech shares could send bitcoin back towards $55,000, and towards $50,000 if Nasdaq selling persists, crypto.news reported. On X he called a 5% drop in Korea's KOSPI \"Not a great start to the week.\"",
-      source: { name: "crypto.news", url: "https://crypto.news/bitcoin-price-reclaims-61k-arthur-hayes-warns-of-50k/" },
+      date: "2026-11-24",
+      text: "As Nvidia jumped about 31% on Jensen Huang's return, posted on X that the rally was \"the worst thing\" for crypto and that \"We need US equities to burn so the Fed prints\", Stocktwits reported. On The Defiant podcast the same day he said the AI bubble could burst in the second half of 2027 and that money printing alone sets bitcoin's direction, according to Bloomingbit.",
+      source: { name: "Stocktwits", url: "https://stocktwits.com/news-articles/markets/cryptocurrency/arthur-hayes-nvidia-rally-bitcoin-november-selloff/cNbrzA2R9k3" },
     },
   },
   lee: {
@@ -122,9 +122,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/fundstrat",
     focus: ["Bitcoin", "Gold", "Ethereum"],
     take: {
-      date: "2026-11-16",
-      text: "Called ether's recent \"waterfall decline in price\" out of line with its fundamentals, pointing to banks building tokenization projects on Ethereum, and blamed part of the selling on Nvidia-linked margin selling in Asia and investors raising cash before Anthropic's IPO. BitMine added 7,653 ETH that week, taking it to 6,077,745 ETH, about 4.97% of supply.",
-      source: { name: "The Block", url: "https://www.theblock.co/news/business/2026-11-16-tom-lee-ethereum-waterfall-decline-price-defies-fundamentals-bitmine-adds-7653-eth-440904" },
+      date: "2026-11-23",
+      text: "Made the case that ether is \"hard money\", arguing its supply has grown at about the same rate as bitcoin's since mid-2025 and far slower than solana's or XRP's. BitMine added 7,819 ETH that week, taking it to 6,085,564 ETH, about 4.98% of supply, The Block reported.",
+      source: { name: "The Block", url: "https://www.theblock.co/news/business/2026-11-23-bitmine-adds-7819-eth-tom-lee-makes-hard-money-case-444948" },
     },
   },
   alden: {
@@ -184,6 +184,23 @@ export type MoverEvent = {
 export const MOVERS_REVIEWED_BY: string | null = PAGE_REVIEWS.movers;
 
 export const EVENTS: MoverEvent[] = [
+  {
+    slug: "saylor-we-dont-need-a-bailout-2026-11",
+    person: "saylor",
+    platform: "X",
+    postedAt: "2026-11-23T19:07:21Z",
+    precision: "minute",
+    postUrl: "https://x.com/saylor/status/2124942899356082554",
+    summary: "As Strategy's market value slipped below the value of its bitcoin, Saylor posted on X: \"We don't need a bailout.\"",
+    assets: ["BTC", "MSTR"],
+    hlCoin: "BTC",
+    reported: "Bitcoin.com News covered the post but did not report a price reaction. It said Strategy's market cap of about $35.7 billion was below the roughly $51.3 billion value of its 851,305 BTC, and that MSTR fell about 30% between 10 and 23 November. The next day MSTR dropped another 7% to $78.50, its lowest since early 2024, CoinDesk reported.",
+    lesson: "When a company trades below the value of the bitcoin it holds, the market is pricing in its debts, dividends and the risk of forced selling. A reassuring post does not change that maths.",
+    sources: [
+      { name: "Bitcoin.com News", url: "https://news.bitcoin.com/crypto-news/saylor-strategy-worth-less-than-bitcoin-holdings/" },
+      { name: "CoinDesk", url: "https://www.coindesk.com/tech/2026/11/24/live-updates-bitcoin-pulls-back-to-usd60-000-as-stock-rally-fails-to-budge-crypto" },
+    ],
+  },
   {
     slug: "saylor-dots-arent-done-2026-11",
     person: "saylor",

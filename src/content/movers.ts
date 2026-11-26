@@ -80,9 +80,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/saylor",
     focus: ["Bitcoin"],
     take: {
-      date: "2026-11-23",
-      text: "After posting \"The dots aren't done\" on Sunday, disclosed that Strategy bought 457 BTC for about $29.6 million at an average of $64,898, taking its holdings to 851,305 BTC at an average cost of $75,446, according to The Block. The purchase was funded by selling MSTR shares.",
-      source: { name: "The Block", url: "https://www.theblock.co/news/business/2026-11-23-the-dots-arent-done-michael-saylor-bitcoin-444907" },
+      date: "2026-11-25",
+      text: "In a keynote at the ITC conference in Miami, published this week, said Strategy plans to buy the roughly 900,000 bitcoin still to be mined and wants to drive the price to $10 million a coin. He gave no timeline, crypto.news reported.",
+      source: { name: "crypto.news", url: "https://crypto.news/saylor-strategy-buy-all-unmined-bitcoin/" },
     },
   },
   schiff: {

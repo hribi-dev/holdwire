@@ -1,11 +1,13 @@
 {
  "news": [
+  "aave-app-public-launch-savings-63-million-2026-11-26",
   "biggest-hype-whale-adds-7-million-avoid-liquidation-2026-11-22",
   "binance-hack-fake-job-interview-post-mortem-2026-11-04",
   "binance-hack-laundering-coinjoins-elliptic-2026-11-21",
   "binance-hackers-eight-weeks-access-seal-2026-11-07",
   "binance-iran-accounts-investigator-irs-2026-11-10",
   "binance-pool-bitcoin-mining-shutdown-2026-11-09",
+  "bitcoin-57300-low-pce-market-cap-lowest-since-2024-2026-11-26",
   "bitcoin-60000-put-biggest-options-bet-2026-11-16",
   "bitcoin-back-above-80000-after-midterms-2026-11-05",
   "bitcoin-below-63000-waller-half-point-hike-2026-11-19",
@@ -35,6 +37,7 @@
   "gnosis-pay-customer-data-breach-2026-11-07",
   "gold-back-above-3600-after-worst-week-2026-11-23",
   "gold-back-above-4000-silver-jumps-2026-11-05",
+  "gold-below-3500-15-month-low-after-pce-2026-11-26",
   "gold-below-3600-worst-week-eight-months-2026-11-20",
   "gold-below-3900-after-weekly-drop-fed-hike-odds-2026-11-16",
   "gold-falls-14-month-low-silver-drops-5-percent-2026-11-19",
@@ -92,11 +95,14 @@
   "trump-nominates-sec-cftc-commissioners-2026-11-13",
   "trump-third-meme-coin-dinner-trump-below-1-2026-11-24",
   "uk-fca-opens-crypto-applications-banks-2026-11-10",
+  "unicredit-capital-protected-bitcoin-certificate-italy-retail-2026-11-26",
   "upbit-lists-hype-hyperliquid-2026-11-10",
   "visa-direct-stablecoin-prefunding-asia-pacific-2026-11-20",
-  "visa-western-union-usdpt-stablecoin-settlement-2026-11-13"
+  "visa-western-union-usdpt-stablecoin-settlement-2026-11-13",
+  "warren-van-hollen-letters-sec-regulation-crypto-innovation-exemption-2026-11-26"
  ],
  "blog": [
+  "abraxas-exits-hyperliquid-franklin-adds-hype-what-it-means-2026-11-26",
   "anthropic-closes-97-hyperliquid-perp-what-it-means-2026-11-20",
   "anthropic-ipo-hyperliquid-pre-ipo-perp-what-it-means-2026-11-19",
   "banks-270-million-stablecoin-project-faro-what-it-means-2026-11-11",
@@ -112,6 +118,7 @@
   "bitcoin-rebounds-60000-after-55000-low-what-it-means-2026-11-22",
   "bitcoin-three-month-low-hot-us-inflation-2026-11-11",
   "coinbase-federal-trust-charter-what-it-means-2026-11-10",
+  "coldcard-postmortem-seed-flaw-1778-btc-what-it-means-2026-11-26",
   "credit-mutuel-arkea-crypto-theft-what-it-means-2026-11-05",
   "dbs-jpmorgan-tokenized-deposits-weekend-transfers-what-it-means-2026-11-17",
   "democrats-win-congress-what-it-means-for-crypto-2026-11-04",

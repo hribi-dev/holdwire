@@ -66,9 +66,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/cz_binance",
     focus: ["Bitcoin", "Memecoins"],
     take: {
-      date: "2026-11-09",
-      text: "Urged the crypto industry to drop its infighting, arguing that most crypto prices move together so damage to one project spreads to all, and summed it up as \"decentralized but united\".",
-      source: { name: "TokenPost", url: "https://www.tokenpost.com/news/insights/52247" },
+      date: "2026-11-27",
+      text: "In an interview at a BNB Chain event in Bangkok, said $60,000 is already a good price for bitcoin over a longer horizon because it was the previous cycle's high, though he would prefer $120,000. He said AI companies such as SpaceX and Anthropic are drawing capital away from crypto, CoinGape reported.",
+      source: { name: "CoinGape", url: "https://coingape.com/cz-argues-60k-is-already-a-strong-price-point-for-bitcoin/" },
     },
   },
   saylor: {

@@ -66,9 +66,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/cz_binance",
     focus: ["Bitcoin", "Memecoins"],
     take: {
-      date: "2026-11-27",
-      text: "In an interview at a BNB Chain event in Bangkok, said $60,000 is already a good price for bitcoin over a longer horizon because it was the previous cycle's high, though he would prefer $120,000. He said AI companies such as SpaceX and Anthropic are drawing capital away from crypto, CoinGape reported.",
-      source: { name: "CoinGape", url: "https://coingape.com/cz-argues-60k-is-already-a-strong-price-point-for-bitcoin/" },
+      date: "2026-11-28",
+      text: "At a fireside chat at Binance Blockchain Week in Bangkok, called Netflix's FTX series The Altruists \"basically defamation\" and said he is taking legal advice. He also said Binance \"got a bit complacent\" before its $6.3 billion hack, which he said began with fake recruiters approaching more than 1,000 employees, and proposed an industry security alliance, The Block reported.",
+      source: { name: "The Block", url: "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599" },
     },
   },
   saylor: {
@@ -94,9 +94,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/PeterSchiff",
     focus: ["Gold", "Macro", "Bitcoin"],
     take: {
-      date: "2026-11-22",
-      text: "On his podcast, said Strategy is \"about to blow up\", arguing that the rising yield on its STRC preferred shares makes raising new money more expensive. Strategy's bitcoin was about 22% below its average cost at the time, BeInCrypto reported; the company says its cash reserve covers about 3.4 years of dividend payments.",
-      source: { name: "BeInCrypto via Yahoo Finance", url: "https://finance.yahoo.com/markets/crypto/articles/strategys-bitcoin-stack-22-underwater-050628958.html" },
+      date: "2026-11-28",
+      text: "Posted on X that bitcoin and ether were \"breaking down again\" and warned of another rough weekend for crypto. In a follow-up he said he could think of no reasons to buy, pointing to the risk-off mood, rising hacking risk and shifting politics, Bitcoin.com News reported.",
+      source: { name: "Bitcoin.com News", url: "https://news.bitcoin.com/featured/peter-schiff-sees-more-reasons-to-sell-as-bitcoin-and-ether-slide/" },
     },
   },
   hayes: {

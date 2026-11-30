@@ -43,9 +43,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/elonmusk",
     focus: ["Memecoins", "Bitcoin"],
     take: {
-      date: "2026-10-30",
-      text: "Warned that superintelligent AI agents could one day exploit crypto systems, while saying there was no evidence AI played a part in the Binance hack.",
-      source: { name: "Crypto Briefing", url: "https://cryptobriefing.com/elon-musk-ai-hacks-crypto-binance/" },
+      date: "2026-11-29",
+      text: "Replied on X to rumours that an AI lab had broken RSA-2048 encryption, saying he had heard the same from a few people. He named no lab and gave no evidence; bitcoin did not react, and no break has been shown.",
+      source: { name: "Ticker", url: "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/" },
     },
   },
   trump: {

@@ -122,9 +122,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/fundstrat",
     focus: ["Bitcoin", "Gold", "Ethereum"],
     take: {
-      date: "2026-11-23",
-      text: "Made the case that ether is \"hard money\", arguing its supply has grown at about the same rate as bitcoin's since mid-2025 and far slower than solana's or XRP's. BitMine added 7,819 ETH that week, taking it to 6,085,564 ETH, about 4.98% of supply, The Block reported.",
-      source: { name: "The Block", url: "https://www.theblock.co/news/business/2026-11-23-bitmine-adds-7819-eth-tom-lee-makes-hard-money-case-444948" },
+      date: "2026-11-30",
+      text: "In BitMine's weekly update, pointed to the unproven rumours that RSA-2048 encryption had been cracked and argued that AI-driven security threats could speed institutions' move to a more secure settlement layer such as Ethereum. BitMine added 7,640 ETH that week, taking it to 6,093,204 ETH, about 4.98% of supply, The Block reported.",
+      source: { name: "The Block", url: "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095" },
     },
   },
   alden: {
@@ -184,6 +184,23 @@ export type MoverEvent = {
 export const MOVERS_REVIEWED_BY: string | null = PAGE_REVIEWS.movers;
 
 export const EVENTS: MoverEvent[] = [
+  {
+    slug: "saylor-dots-add-up-2026-11",
+    person: "saylor",
+    platform: "X",
+    postedAt: "2026-11-29T13:31:40Z",
+    precision: "minute",
+    postUrl: "https://x.com/saylor/status/2127032751249392051",
+    summary: "On Sunday, Saylor shared Strategy's bitcoin purchase tracker with the caption \"The dots add up.\" A week earlier he had posted \"The dots aren't done.\"",
+    assets: ["BTC", "MSTR"],
+    hlCoin: "BTC",
+    reported: "Bloomingbit read the post as a hint at another purchase but did not report a price reaction, noting Strategy's holdings were about $13.2 billion below cost. Monday's filing confirmed 1,195 BTC bought for about $71.5 million at an average of $59,842, taking Strategy to 852,500 BTC, The Block reported. Bitcoin closed that week at $59,942, its eighth weekly loss in a row.",
+    lesson: "The tracker post has become a weekly routine that precedes a filing. The size matters more than the hint: 1,195 BTC was larger than the two weeks before, but still small next to the record $6.2 billion that left US bitcoin ETFs in November.",
+    sources: [
+      { name: "Bloomingbit", url: "https://en.bloomingbit.io/feed/news/125467" },
+      { name: "The Block", url: "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662" },
+    ],
+  },
   {
     slug: "saylor-we-dont-need-a-bailout-2026-11",
     person: "saylor",

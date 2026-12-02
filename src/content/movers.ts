@@ -159,9 +159,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/VitalikButerin",
     focus: ["Ethereum"],
     take: {
-      date: "2026-11-08",
-      text: "In an X thread, argued that ETH should be valued mainly as a store of value rather than on the fees it burns, saying the burn is fine to keep but holders should not depend on it, and that survival and stability, such as post-quantum security, matter most.",
-      source: { name: "The Block", url: "https://theblock.co/news/ecosystems/2026-11-08-vitalik-buterin-says-eth-should-be-valued-as-a-store-of-value-not-a-fee-burning-token-436022" },
+      date: "2026-12-01",
+      text: "Responding to Anthropic's lattice cryptography papers in an ethresear.ch post, said the quantum attack affects efficient schemes for computing on encrypted data built on ring- and module-LWE, and argued researchers urgently need alternative cryptographic building blocks, adding that he is optimistic about obfuscation, PANews reported.",
+      source: { name: "PANews", url: "https://panews.io/articles/01a22f6e-af65-7786-acfc-2225d8b86a53" },
     },
   },
 };

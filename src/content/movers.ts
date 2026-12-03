@@ -80,9 +80,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/saylor",
     focus: ["Bitcoin"],
     take: {
-      date: "2026-11-25",
-      text: "In a keynote at the ITC conference in Miami, published this week, said Strategy plans to buy the roughly 900,000 bitcoin still to be mined and wants to drive the price to $10 million a coin. He gave no timeline, crypto.news reported.",
-      source: { name: "crypto.news", url: "https://crypto.news/saylor-strategy-buy-all-unmined-bitcoin/" },
+      date: "2026-12-02",
+      text: "Posted on X that Strategy added 180,000 BTC through November 2026 while miners produced about 150,000, and that demand for its \"Digital Credit\" could fund buying the roughly 880,000 BTC still to be mined. Strategy holds 852,500 BTC bought at an average of about $75,400, which leaves its holdings roughly 20% below cost, Bitcoin.com News noted.",
+      source: { name: "Bitcoin.com News", url: "https://news.bitcoin.com/market-updates/mstr-jumps-7-outside-msci-saylor-strategy-180000-btc-miners/" },
     },
   },
   schiff: {
@@ -123,8 +123,8 @@ export const PEOPLE: Record<PersonId, Person> = {
     focus: ["Bitcoin", "Gold", "Ethereum"],
     take: {
       date: "2026-11-30",
-      text: "In BitMine's weekly update, pointed to the unproven rumours that RSA-2048 encryption had been cracked and argued that AI-driven security threats could speed institutions' move to a more secure settlement layer such as Ethereum. BitMine added 7,640 ETH that week, taking it to 6,093,204 ETH, about 4.98% of supply, The Block reported.",
-      source: { name: "The Block", url: "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095" },
+      text: "In a CNBC interview, said he expects the Nasdaq, bitcoin and crypto to turn upward at the same time, that he had underestimated how fast markets would fall, and that the S&P 500 could gain 20% in 2027, Bitcoin.com News reported.",
+      source: { name: "Bitcoin.com News", url: "https://news.bitcoin.com/featured/tom-lee-sees-bitcoin-rebound-with-nasdaq-20-sp-500-upside-in-2027/" },
     },
   },
   alden: {

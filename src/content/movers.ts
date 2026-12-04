@@ -43,9 +43,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/elonmusk",
     focus: ["Memecoins", "Bitcoin"],
     take: {
-      date: "2026-11-29",
-      text: "Replied on X to rumours that an AI lab had broken RSA-2048 encryption, saying he had heard the same from a few people. He named no lab and gave no evidence; bitcoin did not react, and no break has been shown.",
-      source: { name: "Ticker", url: "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/" },
+      date: "2026-12-03",
+      text: "Shared the NSA's post-quantum warning on X, calling it very important to upgrade your cryptography and saying older protocols are no longer secure. About an hour later he joked that bitcoin holders were safe \"for now\". No attack on bitcoin's cryptography has been shown.",
+      source: { name: "Euronews", url: "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography" },
     },
   },
   trump: {
@@ -80,9 +80,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/saylor",
     focus: ["Bitcoin"],
     take: {
-      date: "2026-12-02",
-      text: "Posted on X that Strategy added 180,000 BTC through November 2026 while miners produced about 150,000, and that demand for its \"Digital Credit\" could fund buying the roughly 880,000 BTC still to be mined. Strategy holds 852,500 BTC bought at an average of about $75,400, which leaves its holdings roughly 20% below cost, Bitcoin.com News noted.",
-      source: { name: "Bitcoin.com News", url: "https://news.bitcoin.com/market-updates/mstr-jumps-7-outside-msci-saylor-strategy-180000-btc-miners/" },
+      date: "2026-12-03",
+      text: "As bitcoin fell to a two-year low on the NSA's cryptography warning, said on X that no practical AI or quantum attack on bitcoin's cryptography has been publicly demonstrated and called it a manageable engineering problem rather than an existential crisis, saying bitcoin's defences can be upgraded, Crypto Briefing reported.",
+      source: { name: "Crypto Briefing via TradingView", url: "https://www.tradingview.com/news/cryptobriefing:90c080f28094b:0-strategy-s-michael-saylor-no-proven-ai-or-quantum-threats-to-bitcoin/" },
     },
   },
   schiff: {
@@ -94,9 +94,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/PeterSchiff",
     focus: ["Gold", "Macro", "Bitcoin"],
     take: {
-      date: "2026-11-28",
-      text: "Posted on X that bitcoin and ether were \"breaking down again\" and warned of another rough weekend for crypto. In a follow-up he said he could think of no reasons to buy, pointing to the risk-off mood, rising hacking risk and shifting politics, Bitcoin.com News reported.",
-      source: { name: "Bitcoin.com News", url: "https://news.bitcoin.com/featured/peter-schiff-sees-more-reasons-to-sell-as-bitcoin-and-ether-slide/" },
+      date: "2026-12-03",
+      text: "As bitcoin hit about $50,700, posted on X that a break below $49,500 would complete a head-and-shoulders pattern he had warned about, adding that its measured move \"actually puts Bitcoin at zero\". He said a retest of the uptrend from December 2018 was more likely, and that a Fed pivot should be read as a signal to buy gold, Benzinga reported.",
+      source: { name: "Benzinga via TradingView", url: "https://www.tradingview.com/news/benzinga:7483ef225094b:0-bitcoin-at-zero-schiff-flags-49-500-breakdown-level-as-gold-silver-rally-4/" },
     },
   },
   hayes: {
@@ -184,6 +184,24 @@ export type MoverEvent = {
 export const MOVERS_REVIEWED_BY: string | null = PAGE_REVIEWS.movers;
 
 export const EVENTS: MoverEvent[] = [
+  {
+    slug: "musk-btc-safe-for-now-2026-12",
+    person: "musk",
+    platform: "X",
+    postedAt: "2026-12-03T06:17:42Z",
+    precision: "minute",
+    postUrl: "https://x.com/elonmusk/status/2128373091260633307",
+    summary: "An hour after urging people to upgrade their cryptography, Musk replied to a post on Cloudflare's warning: \"Ur btc is safe (for now)\", with a laughing emoji.",
+    assets: ["BTC"],
+    hlCoin: "BTC",
+    reported: "Moby, republished by Yahoo Finance, reported that bitcoin had already fallen more than 5% in the two hours after Prince's post and fell about another 11% after Musk's reply, holding around $50,000–52,000 when it wrote; it did not show the reply caused the drop. Blockonomi put bitcoin near $56,000 later that morning. Bitcoin bottomed at about $50,800 that afternoon UTC, its lowest since August 2024, as more than $1 billion of leveraged longs were liquidated, CoinDesk and Euronews reported.",
+    lesson: "A joke with a caveat in brackets landed in a market already panicking over a warning with no technical details. In moments like this the move is driven by leverage and uncertainty; a single post adds noise, not information.",
+    sources: [
+      { name: "Yahoo Finance (Moby)", url: "https://finance.yahoo.com/markets/crypto/articles/cloudflare-ceo-ominous-cryptography-tweet-185436563.html" },
+      { name: "Blockonomi", url: "https://blockonomi.com/musk-says-bitcoin-security-holds-for-now-as-cloudflare-warns/" },
+      { name: "CoinDesk", url: "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk" },
+    ],
+  },
   {
     slug: "saylor-dots-add-up-2026-11",
     person: "saylor",

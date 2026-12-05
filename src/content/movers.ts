@@ -43,9 +43,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/elonmusk",
     focus: ["Memecoins", "Bitcoin"],
     take: {
-      date: "2026-12-03",
-      text: "Shared the NSA's post-quantum warning on X, calling it very important to upgrade your cryptography and saying older protocols are no longer secure. About an hour later he joked that bitcoin holders were safe \"for now\". No attack on bitcoin's cryptography has been shown.",
-      source: { name: "Euronews", url: "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography" },
+      date: "2026-12-04",
+      text: "Wrote on X that, regarding the cryptography vulnerabilities raised by AI, there is \"no immediate risk\" to people's bank accounts or cryptocurrency, a day after urging everyone to upgrade their cryptography, Business Insider reported. Late that night, after bitcoin's flash crash, he replied with a 100 emoji to a post arguing bitcoin would recover.",
+      source: { name: "Business Insider via AOL", url: "https://www.aol.com/articles/elon-musk-says-theres-no-164913000.html" },
     },
   },
   trump: {
@@ -80,9 +80,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/saylor",
     focus: ["Bitcoin"],
     take: {
-      date: "2026-12-03",
-      text: "As bitcoin fell to a two-year low on the NSA's cryptography warning, said on X that no practical AI or quantum attack on bitcoin's cryptography has been publicly demonstrated and called it a manageable engineering problem rather than an existential crisis, saying bitcoin's defences can be upgraded, Crypto Briefing reported.",
-      source: { name: "Crypto Briefing via TradingView", url: "https://www.tradingview.com/news/cryptobriefing:90c080f28094b:0-strategy-s-michael-saylor-no-proven-ai-or-quantum-threats-to-bitcoin/" },
+      date: "2026-12-04",
+      text: "On the Risk Reversal podcast, said there is \"no credible quantum computer\" and no credible cryptographic threat to bitcoin, and called the week's warnings a very successful guerrilla marketing campaign for Anthropic and Cloudflare, Stocktwits reported.",
+      source: { name: "Stocktwits via TradingView", url: "https://www.tradingview.com/news/stocktwits:b522c58f3094b:0-elon-musk-says-there-s-no-immediate-risk-from-quantum-threat-michael-saylor-calls-it-guerrilla-marketing-for-anthropic-cloudflare/" },
     },
   },
   schiff: {
@@ -184,6 +184,23 @@ export type MoverEvent = {
 export const MOVERS_REVIEWED_BY: string | null = PAGE_REVIEWS.movers;
 
 export const EVENTS: MoverEvent[] = [
+  {
+    slug: "musk-100-bitcoin-recover-2026-12",
+    person: "musk",
+    platform: "X",
+    postedAt: "2026-12-05T02:09:22Z",
+    precision: "minute",
+    postUrl: "https://x.com/elonmusk/status/2129035369157210433",
+    summary: "Hours after bitcoin's Friday-evening flash crash, Musk replied with a single 100 emoji to a post arguing that bitcoin will recover. He did not say he expects a rebound or plans to buy, TheStreet noted.",
+    assets: ["BTC"],
+    hlCoin: "BTC",
+    reported: "TheStreet reported the reply but no price reaction. Bitcoin traded near $43,700 at 9:40 p.m. New York time on Friday, about half an hour before the post, after falling as low as about $41,700. Earlier on Friday Musk had written that there was no immediate risk to bank accounts or crypto from the AI cryptography findings, Business Insider reported.",
+    lesson: "An emoji is an opinion, not information. After a leverage-driven crash, prices are set by who still has to sell, not by reassurance from famous accounts.",
+    sources: [
+      { name: "TheStreet", url: "https://www.thestreet.com/crypto/markets/elon-musk-agrees-bitcoin-can-recover-from-crash" },
+      { name: "Business Insider via AOL", url: "https://www.aol.com/articles/elon-musk-says-theres-no-164913000.html" },
+    ],
+  },
   {
     slug: "musk-btc-safe-for-now-2026-12",
     person: "musk",

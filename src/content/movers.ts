@@ -66,9 +66,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/cz_binance",
     focus: ["Bitcoin", "Memecoins"],
     take: {
-      date: "2026-11-28",
-      text: "At a fireside chat at Binance Blockchain Week in Bangkok, called Netflix's FTX series The Altruists \"basically defamation\" and said he is taking legal advice. He also said Binance \"got a bit complacent\" before its $6.3 billion hack, which he said began with fake recruiters approaching more than 1,000 employees, and proposed an industry security alliance, The Block reported.",
-      source: { name: "The Block", url: "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599" },
+      date: "2026-12-05",
+      text: "As bitcoin crashed toward $42,000, posted on X that bitcoin \"will continue to exist\" and urged holders to think long term, saying holding through downturns like this one matters too. He gave no price target or timeline, Bloomingbit reported.",
+      source: { name: "Bloomingbit", url: "https://en.bloomingbit.io/feed/news/125970" },
     },
   },
   saylor: {
@@ -94,9 +94,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/PeterSchiff",
     focus: ["Gold", "Macro", "Bitcoin"],
     take: {
-      date: "2026-12-03",
-      text: "As bitcoin hit about $50,700, posted on X that a break below $49,500 would complete a head-and-shoulders pattern he had warned about, adding that its measured move \"actually puts Bitcoin at zero\". He said a retest of the uptrend from December 2018 was more likely, and that a Fed pivot should be read as a signal to buy gold, Benzinga reported.",
-      source: { name: "Benzinga via TradingView", url: "https://www.tradingview.com/news/benzinga:7483ef225094b:0-bitcoin-at-zero-schiff-flags-49-500-breakdown-level-as-gold-silver-rally-4/" },
+      date: "2026-12-05",
+      text: "In posts on X on Friday and early Saturday, said bitcoin's head-and-shoulders pattern was complete and pointed to about $35,000, and that the five biggest bitcoin bear markets averaged an 85% decline. He also argued US taxpayers had lost almost $8.5 billion on the Strategic Bitcoin Reserve, PrimeXBT News reported, citing Bitcoin.com News.",
+      source: { name: "PrimeXBT News", url: "https://primexbt.com/news/peter-schiff-eyes-19000-bitcoin-as-polymarket-puts-63-9-odds-on-40000-dip/" },
     },
   },
   hayes: {

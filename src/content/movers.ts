@@ -43,9 +43,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/elonmusk",
     focus: ["Memecoins", "Bitcoin"],
     take: {
-      date: "2026-12-04",
-      text: "Wrote on X that, regarding the cryptography vulnerabilities raised by AI, there is \"no immediate risk\" to people's bank accounts or cryptocurrency, a day after urging everyone to upgrade their cryptography, Business Insider reported. Late that night, after bitcoin's flash crash, he replied with a 100 emoji to a post arguing bitcoin would recover.",
-      source: { name: "Business Insider via AOL", url: "https://www.aol.com/articles/elon-musk-says-theres-no-164913000.html" },
+      date: "2026-12-06",
+      text: "Replied \"True\" on X to a post by developer tetsuo titled \"Bitcoin is EXTREMELY safe\", which argued that brute-forcing bitcoin keys is infeasible and that past thefts came from leaked keys and weak randomness, not broken maths, BlockBeats reported. It was his fifth comment backing bitcoin's security in a week, after saying on 4 December there was no immediate risk to bank accounts or crypto.",
+      source: { name: "KuCoin News (BlockBeats)", url: "https://www.kucoin.com/news/flash/elon-musk-reiterates-bitcoin-s-security-in-five-recent-statements" },
     },
   },
   trump: {
@@ -80,9 +80,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/saylor",
     focus: ["Bitcoin"],
     take: {
-      date: "2026-12-04",
-      text: "On the Risk Reversal podcast, said there is \"no credible quantum computer\" and no credible cryptographic threat to bitcoin, and called the week's warnings a very successful guerrilla marketing campaign for Anthropic and Cloudflare, Stocktwits reported.",
-      source: { name: "Stocktwits via TradingView", url: "https://www.tradingview.com/news/stocktwits:b522c58f3094b:0-elon-musk-says-there-s-no-immediate-risk-from-quantum-threat-michael-saylor-calls-it-guerrilla-marketing-for-anthropic-cloudflare/" },
+      date: "2026-12-06",
+      text: "Posted on X that bitcoin's existing cryptography remains secure and no protocol change is needed today, while saying the network should prepare post-quantum options for holders over a years-long transition. He said he does not endorse any proposal to freeze existing coins, walking back part of a Friday post, and hinted at another Strategy purchase with \"One dot at a time\", The Block reported.",
+      source: { name: "The Block", url: "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824" },
     },
   },
   schiff: {

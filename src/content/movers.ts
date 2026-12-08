@@ -44,8 +44,8 @@ export const PEOPLE: Record<PersonId, Person> = {
     focus: ["Memecoins", "Bitcoin"],
     take: {
       date: "2026-12-06",
-      text: "Replied \"True\" on X to a post by developer tetsuo titled \"Bitcoin is EXTREMELY safe\", which argued that brute-forcing bitcoin keys is infeasible and that past thefts came from leaked keys and weak randomness, not broken maths, BlockBeats reported. It was his fifth comment backing bitcoin's security in a week, after saying on 4 December there was no immediate risk to bank accounts or crypto.",
-      source: { name: "KuCoin News (BlockBeats)", url: "https://www.kucoin.com/news/flash/elon-musk-reiterates-bitcoin-s-security-in-five-recent-statements" },
+      text: "In a YouTube interview with Tim Pool on Sunday, said bitcoin \"will be fine\" and that there is \"plenty of time\" to deal with the cryptographic threats raised by AI research, suggesting a move to much longer keys. It followed several X posts in the same week saying bitcoin's security holds, The Block reported.",
+      source: { name: "The Block", url: "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105" },
     },
   },
   trump: {
@@ -184,6 +184,23 @@ export type MoverEvent = {
 export const MOVERS_REVIEWED_BY: string | null = PAGE_REVIEWS.movers;
 
 export const EVENTS: MoverEvent[] = [
+  {
+    slug: "vitalik-aztec-tee-bn254-2026-12",
+    person: "vitalik",
+    platform: "X",
+    postedAt: "2026-12-07T06:36:22Z",
+    precision: "minute",
+    postUrl: "https://x.com/VitalikButerin/status/2129827340578640150",
+    summary: "A day after the Ethereum Foundation called the BN254 curve unsafe, Buterin posted that Aztec, if properly bridged, could pair cryptography with TEEs as a short-term 2-of-2 safeguard.",
+    assets: ["AZTEC"],
+    reported: "Aztec's AZTEC token rose more than 40% and briefly topped $0.01, trading at $0.00965 at 06:44 UTC, TokenPost reported. A PANews post on OKX Orbit put the AZTEC perpetual's jump at about 41% within seven minutes, from about $0.0072 to $0.0102, before it eased to roughly 38% up on the day.",
+    lesson: "A short technical comment from a founder can move a small token by tens of percent in minutes, and much of that move can fade the same day. The comment described a temporary safeguard, not a fix for BN254.",
+    sources: [
+      { name: "ChainCatcher", url: "https://www.chaincatcher.com/en/article/2310900" },
+      { name: "TokenPost", url: "https://www.tokenpost.com/news/investing/70194" },
+      { name: "OKX Orbit (PANews)", url: "https://www.okx.com/en-us/orbit/insight/94782470006624" },
+    ],
+  },
   {
     slug: "musk-100-bitcoin-recover-2026-12",
     person: "musk",

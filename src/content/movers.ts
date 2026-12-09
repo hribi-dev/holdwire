@@ -56,6 +56,11 @@ export const PEOPLE: Record<PersonId, Person> = {
     handle: "@realDonaldTrump",
     profileUrl: "https://truthsocial.com/@realDonaldTrump",
     focus: ["Bitcoin", "Macro"],
+    take: {
+      date: "2026-12-06",
+      text: "Three days before a Fed meeting priced for a rate hike, demanded a \"giant\" rate cut in an all-caps Truth Social post, saying US rates are far too high and that there is deflation rather than real inflation. Markets still priced a hike at above 95%, investingLive reported.",
+      source: { name: "investingLive", url: "https://investinglive.com/central-banks/trump-wants-a-giant-fed-rate-cut-but-markets-see-95-plus-odds-of-a-hike-this-week/" },
+    },
   },
   cz: {
     name: "Changpeng Zhao (CZ)",
@@ -108,9 +113,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/CryptoHayes",
     focus: ["Macro", "Bitcoin", "Ethereum"],
     take: {
-      date: "2026-11-24",
-      text: "As Nvidia jumped about 31% on Jensen Huang's return, posted on X that the rally was \"the worst thing\" for crypto and that \"We need US equities to burn so the Fed prints\", Stocktwits reported. On The Defiant podcast the same day he said the AI bubble could burst in the second half of 2027 and that money printing alone sets bitcoin's direction, according to Bloomingbit.",
-      source: { name: "Stocktwits", url: "https://stocktwits.com/news-articles/markets/cryptocurrency/arthur-hayes-nvidia-rally-bitcoin-november-selloff/cNbrzA2R9k3" },
+      date: "2026-12-09",
+      text: "In a new essay, said bitcoin probably bottomed near $41,000 and that fears of AI breaking cryptography are overstated, suggesting AI labs such as Anthropic and OpenAI may be using the fear to win government support. He expects that support to come through rate cuts or renewed money printing, and said his trading orders bought Zcash during last week's sell-off, KuCoin News reported, citing Odaily.",
+      source: { name: "KuCoin News (Odaily)", url: "https://kucoin.com/news/flash/arthur-hayes-suggests-btc-may-have-bottomed-near-41-000-begins-buying-zec" },
     },
   },
   lee: {
@@ -122,9 +127,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/fundstrat",
     focus: ["Bitcoin", "Gold", "Ethereum"],
     take: {
-      date: "2026-11-30",
-      text: "In a CNBC interview, said he expects the Nasdaq, bitcoin and crypto to turn upward at the same time, that he had underestimated how fast markets would fall, and that the S&P 500 could gain 20% in 2027, Bitcoin.com News reported.",
-      source: { name: "Bitcoin.com News", url: "https://news.bitcoin.com/featured/tom-lee-sees-bitcoin-rebound-with-nasdaq-20-sp-500-upside-in-2027/" },
+      date: "2026-12-07",
+      text: "Called the crypto sell-off over AI and quantum headlines a \"fire, ready, aim\" reaction and said Ethereum developers' post-quantum work now looks prescient, as BitMine added 8,623 ETH to hold 6,101,827 ETH, about 4.99% of supply, The Block reported.",
+      source: { name: "The Block", url: "https://theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927" },
     },
   },
   alden: {

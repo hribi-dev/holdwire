@@ -57,9 +57,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://truthsocial.com/@realDonaldTrump",
     focus: ["Bitcoin", "Macro"],
     take: {
-      date: "2026-12-06",
-      text: "Three days before a Fed meeting priced for a rate hike, demanded a \"giant\" rate cut in an all-caps Truth Social post, saying US rates are far too high and that there is deflation rather than real inflation. Markets still priced a hike at above 95%, investingLive reported.",
-      source: { name: "investingLive", url: "https://investinglive.com/central-banks/trump-wants-a-giant-fed-rate-cut-but-markets-see-95-plus-odds-of-a-hike-this-week/" },
+      date: "2026-12-09",
+      text: "About two hours after the Fed raised rates to 4%–4.25%, wrote on Truth Social that it should be cutting instead, that the US should pay the lowest interest rate in the world, and that \"SUCCESS does not cause Inflation, STUPIDITY does\", BSC News reported.",
+      source: { name: "BSC News", url: "https://bsc.news/news/trump-slams-fed-rate-hike" },
     },
   },
   cz: {
@@ -85,9 +85,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/saylor",
     focus: ["Bitcoin"],
     take: {
-      date: "2026-12-06",
-      text: "Posted on X that bitcoin's existing cryptography remains secure and no protocol change is needed today, while saying the network should prepare post-quantum options for holders over a years-long transition. He said he does not endorse any proposal to freeze existing coins, walking back part of a Friday post, and hinted at another Strategy purchase with \"One dot at a time\", The Block reported.",
-      source: { name: "The Block", url: "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824" },
+      date: "2026-12-09",
+      text: "Posted on X that \"AI will take your job long before it takes your Bitcoin\", without elaborating. It followed a week of posts about bitcoin's security against new technology; Strategy holds about 853,000 BTC, BSC News reported.",
+      source: { name: "BSC News", url: "https://bsc.news/news/saylor-ai-jobs-bitcoin-btc" },
     },
   },
   schiff: {
@@ -99,9 +99,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/PeterSchiff",
     focus: ["Gold", "Macro", "Bitcoin"],
     take: {
-      date: "2026-12-05",
-      text: "In posts on X on Friday and early Saturday, said bitcoin's head-and-shoulders pattern was complete and pointed to about $35,000, and that the five biggest bitcoin bear markets averaged an 85% decline. He also argued US taxpayers had lost almost $8.5 billion on the Strategic Bitcoin Reserve, PrimeXBT News reported, citing Bitcoin.com News.",
-      source: { name: "PrimeXBT News", url: "https://primexbt.com/news/peter-schiff-eyes-19000-bitcoin-as-polymarket-puts-63-9-odds-on-40000-dip/" },
+      date: "2026-12-09",
+      text: "Noted on X that gold and silver rose sharply despite what he called the Fed's \"too-little, too-late\" rate hike, and argued that traders expect the Fed to turn to rate cuts soon to support the economy, which he said would push inflation higher, BeInCrypto reported.",
+      source: { name: "BeInCrypto", url: "https://beincrypto.com/peter-schiff-gold-silver-hawkish-fed/" },
     },
   },
   hayes: {
@@ -164,9 +164,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/VitalikButerin",
     focus: ["Ethereum"],
     take: {
-      date: "2026-12-01",
-      text: "Responding to Anthropic's lattice cryptography papers in an ethresear.ch post, said the quantum attack affects efficient schemes for computing on encrypted data built on ring- and module-LWE, and argued researchers urgently need alternative cryptographic building blocks, adding that he is optimistic about obfuscation, PANews reported.",
-      source: { name: "PANews", url: "https://panews.io/articles/01a22f6e-af65-7786-acfc-2225d8b86a53" },
+      date: "2026-12-09",
+      text: "In an X exchange about post-quantum signatures, suggested running the internal steps of several hash functions in sequence instead of computing each hash separately and combining the results, arguing this could be more secure and still use existing hardware acceleration. He gave no formal proof, and it is not an approved Ethereum change, crypto.news reported.",
+      source: { name: "crypto.news", url: "https://crypto.news/vitalik-buterin-post-quantum-hash-signature-security" },
     },
   },
 };
@@ -189,6 +189,24 @@ export type MoverEvent = {
 export const MOVERS_REVIEWED_BY: string | null = PAGE_REVIEWS.movers;
 
 export const EVENTS: MoverEvent[] = [
+  {
+    slug: "trump-fed-lower-rates-after-hike-2026-12",
+    person: "trump",
+    platform: "Truth Social",
+    postedAt: "2026-12-09T21:21:00Z",
+    precision: "minute",
+    postUrl: "https://truthsocial.com/@realDonaldTrump/117758446023682177",
+    summary: "A little over two hours after the Fed raised rates to 4%–4.25% in a 12-0 vote, Trump posted that it should be lowering them instead and ended with \"LOWER INTEREST RATES!\"",
+    assets: ["BTC"],
+    hlCoin: "BTC",
+    reported: "The post did not visibly move bitcoin. CoinGecko prices cited by BSC News put it at about $50,220 when Trump posted and about $50,200 an hour later. The Fed decision itself had moved it more: from about $50,890 at 19:00 UTC to about $49,540 within half an hour.",
+    lesson: "Markets react to who sets the rate, not to who complains about it. The 12-0 vote and the Fed's 2027 forecasts were the new information; the post repeated a demand Trump had already made on Sunday and Tuesday.",
+    sources: [
+      { name: "BSC News", url: "https://bsc.news/news/trump-slams-fed-rate-hike" },
+      { name: "GSM Global News", url: "https://gsmglobalnews.com/article/d20261209-trumpwatch-fedresp1.html" },
+      { name: "The Block", url: "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807" },
+    ],
+  },
   {
     slug: "vitalik-aztec-tee-bn254-2026-12",
     person: "vitalik",

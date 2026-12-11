@@ -57,9 +57,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://truthsocial.com/@realDonaldTrump",
     focus: ["Bitcoin", "Macro"],
     take: {
-      date: "2026-12-09",
-      text: "About two hours after the Fed raised rates to 4%–4.25%, wrote on Truth Social that it should be cutting instead, that the US should pay the lowest interest rate in the world, and that \"SUCCESS does not cause Inflation, STUPIDITY does\", BSC News reported.",
-      source: { name: "BSC News", url: "https://bsc.news/news/trump-slams-fed-rate-hike" },
+      date: "2026-12-10",
+      text: "As US stocks fell close to 3% after the November inflation report, posted on Truth Social that the Fed \"just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars\" and called its rate policy \"INSANE\", repeating his call for cuts a day after the Fed's hike, The Hill reported.",
+      source: { name: "The Hill via Yahoo Finance", url: "https://finance.yahoo.com/economy/policy/articles/trump-blames-fed-insane-rates-204824096.html" },
     },
   },
   cz: {

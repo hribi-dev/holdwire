@@ -43,9 +43,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/elonmusk",
     focus: ["Memecoins", "Bitcoin"],
     take: {
-      date: "2026-12-06",
-      text: "In a YouTube interview with Tim Pool on Sunday, said bitcoin \"will be fine\" and that there is \"plenty of time\" to deal with the cryptographic threats raised by AI research, suggesting a move to much longer keys. It followed several X posts in the same week saying bitcoin's security holds, The Block reported.",
-      source: { name: "The Block", url: "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105" },
+      date: "2026-12-10",
+      text: "Replied \"Already here\" on X to a user asking whether a debt crisis is coming, adding that if a cash-rich company like Meta has trouble raising debt, there is little hope for companies without investment-grade ratings. He did not mention bitcoin, Forbes reported.",
+      source: { name: "Forbes", url: "https://www.forbes.com/sites/digital-assets/2026/12/11/its-already-here-elon-musk-issues-serious-debt-crisis-warning-that-could-trigger-a--bitcoin-price-boom-to-rival-gold/" },
     },
   },
   trump: {
@@ -71,9 +71,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/cz_binance",
     focus: ["Bitcoin", "Memecoins"],
     take: {
-      date: "2026-12-05",
-      text: "As bitcoin crashed toward $42,000, posted on X that bitcoin \"will continue to exist\" and urged holders to think long term, saying holding through downturns like this one matters too. He gave no price target or timeline, Bloomingbit reported.",
-      source: { name: "Bloomingbit", url: "https://en.bloomingbit.io/feed/news/125970" },
+      date: "2026-12-07",
+      text: "Posted on X that he had bought bitcoin almost every day for the past month through an automated script, spot only with no leverage or derivatives, and had sold none, adding that his stablecoins had run out. He gave no price target, Crypto Briefing reported.",
+      source: { name: "Crypto Briefing", url: "https://cryptobriefing.com/cz-daily-bitcoin-purchases-past-month/" },
     },
   },
   saylor: {
@@ -189,6 +189,24 @@ export type MoverEvent = {
 export const MOVERS_REVIEWED_BY: string | null = PAGE_REVIEWS.movers;
 
 export const EVENTS: MoverEvent[] = [
+  {
+    slug: "saylor-bitcoin-is-secure-2026-12",
+    person: "saylor",
+    platform: "X",
+    postedAt: "2026-12-11T13:56:15Z",
+    precision: "minute",
+    postUrl: "https://x.com/saylor/status/2131387588422291860",
+    summary: "With bitcoin down 10.7% over the past week, Saylor posted a one-line message saying bitcoin is secure and that people should worry about everything else instead.",
+    assets: ["BTC"],
+    hlCoin: "BTC",
+    reported: "The post drew about 230,000 views in under 90 minutes, but BSCN reported no price reaction. Bitcoin kept sliding: a Ted Pillows market report put its intraday low at $45,649 at 15:05 UTC, about an hour after the post, before it rebounded toward $47,000 as US stocks recovered later that morning in New York, CoinDesk reported.",
+    lesson: "Reassurance from the largest corporate holder is not new information. That day's moves followed US stocks, interest-rate expectations and leverage, not posts.",
+    sources: [
+      { name: "BSCN (Paragraph)", url: "https://paragraph.com/@bscnalpha/saylor-tells-followers-bitcoin-is-safe-as-price-slides" },
+      { name: "Ted Pillows market report", url: "https://tedpillows.substack.com/p/crypto-and-finance-market-report-678" },
+      { name: "CoinDesk", url: "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000" },
+    ],
+  },
   {
     slug: "trump-fed-lower-rates-after-hike-2026-12",
     person: "trump",

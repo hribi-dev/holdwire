@@ -85,9 +85,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/saylor",
     focus: ["Bitcoin"],
     take: {
-      date: "2026-12-09",
-      text: "Posted on X that \"AI will take your job long before it takes your Bitcoin\", without elaborating. It followed a week of posts about bitcoin's security against new technology; Strategy holds about 853,000 BTC, BSC News reported.",
-      source: { name: "BSC News", url: "https://bsc.news/news/saylor-ai-jobs-bitcoin-btc" },
+      date: "2026-12-12",
+      text: "Posted on X that bitcoin's elliptic-curve encryption \"is secure\" and that a break would take an extraordinary leap in capability, adding that the quantum panic would leave a stronger network. On a podcast he said he sees no credible evidence of an immediate threat, StockTwits reported.",
+      source: { name: "StockTwits via Yahoo Finance", url: "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-fires-back-bitcoin-042252968.html" },
     },
   },
   schiff: {

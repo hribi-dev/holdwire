@@ -141,9 +141,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/LynAldenContact",
     focus: ["Macro", "Gold", "Bitcoin"],
     take: {
-      date: "2026-11-21",
-      text: "Posted on X that bitcoin had fallen 56% and suggested checking back in two to three years, during the next upswing in liquidity and the manufacturing (PMI) cycle.",
-      source: { name: "ChainCatcher", url: "https://www.chaincatcher.com/en/article/2307005" },
+      date: "2026-12-13",
+      text: "In her December newsletter, argued that the US is shifting towards state capitalism, with the government taking stakes in about 20 companies in two years, and expects deficits and gradual debasement to continue. She called liquid bearer assets such as gold and bitcoin structurally attractive, with volatility managed through position sizing.",
+      source: { name: "Lyn Alden newsletter", url: "https://lynalden.com/december-2026-newsletter" },
     },
   },
   pal: {

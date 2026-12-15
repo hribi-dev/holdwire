@@ -85,9 +85,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/saylor",
     focus: ["Bitcoin"],
     take: {
-      date: "2026-12-12",
-      text: "Posted on X that bitcoin's elliptic-curve encryption \"is secure\" and that a break would take an extraordinary leap in capability, adding that the quantum panic would leave a stronger network. On a podcast he said he sees no credible evidence of an immediate threat, StockTwits reported.",
-      source: { name: "StockTwits via Yahoo Finance", url: "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-fires-back-bitcoin-042252968.html" },
+      date: "2026-12-14",
+      text: "Announced that Strategy bought 500 BTC last week for about $23.8 million, at an average of $47,590 each, bringing its holdings to 853,500 BTC. In the same week it spent about $307.2 million buying back its STRC preferred shares, funded by selling common stock, U.Today reported. Its SEC filing also showed the buyback authorisation raised from $4 billion to $5 billion.",
+      source: { name: "U.Today via TradingView", url: "https://www.tradingview.com/news/u_today:0ba665afa094b:0-michael-saylor-s-strategy-buys-bitcoin-s-dip-despite-24-billion-paper-loss/" },
     },
   },
   schiff: {

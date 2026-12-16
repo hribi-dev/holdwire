@@ -190,6 +190,24 @@ export const MOVERS_REVIEWED_BY: string | null = PAGE_REVIEWS.movers;
 
 export const EVENTS: MoverEvent[] = [
   {
+    slug: "saylor-bitcoin-on-sale-200-week-average-2026-12",
+    person: "saylor",
+    platform: "X",
+    postedAt: "2026-12-15T13:13:52Z",
+    precision: "minute",
+    postUrl: "https://x.com/saylor/status/2132826476613419419",
+    summary: "Posted \"Bitcoin is on sale\" with a chart showing bitcoin about 33% below its 200-week moving average, at roughly $45,791 against an average of about $68,614. The post did not announce a new purchase.",
+    assets: ["BTC"],
+    hlCoin: "BTC",
+    reported: "BSC News reported no market reaction to the post. By its check, bitcoin was at about $44,899 around 15:09 UTC, roughly two hours later, and KuCoin's daily report put it at $44,304 at midnight UTC, down 3.13% on the day. BSC News noted that bitcoin had closed more than 33% below its 200-week average on only five days since May 2019.",
+    lesson: "A chart of how far a price sits below its long-term average describes the past, not what comes next. The day's moves followed US inflation data, bond yields and stocks.",
+    sources: [
+      { name: "BSC News", url: "https://bsc.news/news/saylor-bitcoin-sale-200-week-average" },
+      { name: "Crypto Briefing via TradingView", url: "https://www.tradingview.com/news/cryptobriefing:73bb9620d094b:0-michael-saylor-says-bitcoin-is-on-sale-at-33-below-its-200-week-moving-average/" },
+      { name: "KuCoin News", url: "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-16-2026" },
+    ],
+  },
+  {
     slug: "saylor-bitcoin-is-secure-2026-12",
     person: "saylor",
     platform: "X",

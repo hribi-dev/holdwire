@@ -71,9 +71,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/cz_binance",
     focus: ["Bitcoin", "Memecoins"],
     take: {
-      date: "2026-12-07",
-      text: "Posted on X that he had bought bitcoin almost every day for the past month through an automated script, spot only with no leverage or derivatives, and had sold none, adding that his stablecoins had run out. He gave no price target, Crypto Briefing reported.",
-      source: { name: "Crypto Briefing", url: "https://cryptobriefing.com/cz-daily-bitcoin-purchases-past-month/" },
+      date: "2026-12-17",
+      text: "A spokesperson confirmed to Bloomberg that Zhao had converted about $2 billion of the Trump family-linked USD1 stablecoin, received from Abu Dhabi investor MGX, into bitcoin and other assets before USD1's supply began shrinking. The split between bitcoin and other assets was not disclosed, BeInCrypto reported.",
+      source: { name: "BeInCrypto (Bloomberg)", url: "https://beincrypto.com/cz-sold-trump-stablecoin-before-exodus/" },
     },
   },
   saylor: {
@@ -99,9 +99,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/PeterSchiff",
     focus: ["Gold", "Macro", "Bitcoin"],
     take: {
-      date: "2026-12-09",
-      text: "Noted on X that gold and silver rose sharply despite what he called the Fed's \"too-little, too-late\" rate hike, and argued that traders expect the Fed to turn to rate cuts soon to support the economy, which he said would push inflation higher, BeInCrypto reported.",
-      source: { name: "BeInCrypto", url: "https://beincrypto.com/peter-schiff-gold-silver-hawkish-fed/" },
+      date: "2026-12-16",
+      text: "On The Pomp Podcast, said there is a good chance bitcoin could fall below $20,000, or even $10,000, next year, and that if it did he did not see how Strategy could survive as a going concern, The Crypto Times reported.",
+      source: { name: "The Crypto Times", url: "https://www.cryptotimes.io/2026/12/17/bitcoin-critic-peter-schiff-says-saylors-strategy-mstr-wont-survive-if-btc-falls-below-20k/" },
     },
   },
   hayes: {

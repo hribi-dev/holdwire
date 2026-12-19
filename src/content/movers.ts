@@ -99,9 +99,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/PeterSchiff",
     focus: ["Gold", "Macro", "Bitcoin"],
     take: {
-      date: "2026-12-16",
-      text: "On The Pomp Podcast, said there is a good chance bitcoin could fall below $20,000, or even $10,000, next year, and that if it did he did not see how Strategy could survive as a going concern, The Crypto Times reported.",
-      source: { name: "The Crypto Times", url: "https://www.cryptotimes.io/2026/12/17/bitcoin-critic-peter-schiff-says-saylors-strategy-mstr-wont-survive-if-btc-falls-below-20k/" },
+      date: "2026-12-18",
+      text: "Posted on X that bitcoin could fall to $16,500, which would be an 87% drop from its 2025 record and, in his words, the third-biggest percentage decline ever. He added that in dollar terms the current decline is already the biggest, Benzinga reported.",
+      source: { name: "Benzinga", url: "https://www.benzinga.com/crypto/cryptocurrency/26/12/64306357/bitcoin-to-16500-peter-schiff-predicts-third-biggest-decline-ever-to-worsen" },
     },
   },
   hayes: {
@@ -164,9 +164,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/VitalikButerin",
     focus: ["Ethereum"],
     take: {
-      date: "2026-12-09",
-      text: "In an X exchange about post-quantum signatures, suggested running the internal steps of several hash functions in sequence instead of computing each hash separately and combining the results, arguing this could be more secure and still use existing hardware acceleration. He gave no formal proof, and it is not an approved Ethereum change, crypto.news reported.",
-      source: { name: "crypto.news", url: "https://crypto.news/vitalik-buterin-post-quantum-hash-signature-security" },
+      date: "2026-12-18",
+      text: "On the Bitcoin Takeover podcast, said Satoshi Nakamoto's early coins may not be recoverable through a standard post-quantum wallet migration, because they predate deterministic wallets and so there is no seed phrase to rely on, AMBCrypto reported.",
+      source: { name: "AMBCrypto", url: "https://ambcrypto.com/ethereums-buterin-explains-why-bitcoins-recovery-will-be-hard-after-worst-sell-off-since-2024/" },
     },
   },
 };

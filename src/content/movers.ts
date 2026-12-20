@@ -71,9 +71,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/cz_binance",
     focus: ["Bitcoin", "Memecoins"],
     take: {
-      date: "2026-12-17",
-      text: "A spokesperson confirmed to Bloomberg that Zhao had converted about $2 billion of the Trump family-linked USD1 stablecoin, received from Abu Dhabi investor MGX, into bitcoin and other assets before USD1's supply began shrinking. The split between bitcoin and other assets was not disclosed, BeInCrypto reported.",
-      source: { name: "BeInCrypto (Bloomberg)", url: "https://beincrypto.com/cz-sold-trump-stablecoin-before-exodus/" },
+      date: "2026-12-19",
+      text: "Shared findings from a Bloomberg investigation into the $6.3 billion Binance hack, which began with a fake coding task sent to a Binance engineer by recruiters working for a sham start-up, CITA Lab. He posted on X that hackers hire real headhunting firms, several of them, on every channel, Crypto Times reported.",
+      source: { name: "Crypto Times", url: "https://www.cryptotimes.io/2026/12/19/binance-founder-cz-points-to-north-koreas-cita-lab-behind-6-3b-hack/" },
     },
   },
   saylor: {

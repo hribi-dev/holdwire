@@ -85,9 +85,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/saylor",
     focus: ["Bitcoin"],
     take: {
-      date: "2026-12-14",
-      text: "Announced that Strategy bought 500 BTC last week for about $23.8 million, at an average of $47,590 each, bringing its holdings to 853,500 BTC. In the same week it spent about $307.2 million buying back its STRC preferred shares, funded by selling common stock, U.Today reported. Its SEC filing also showed the buyback authorisation raised from $4 billion to $5 billion.",
-      source: { name: "U.Today via TradingView", url: "https://www.tradingview.com/news/u_today:0ba665afa094b:0-michael-saylor-s-strategy-buys-bitcoin-s-dip-despite-24-billion-paper-loss/" },
+      date: "2026-12-20",
+      text: "In an essay on X titled \"Satoshi's Armor and the Elliptic Horizon\", argued that 21,954 public keys tied to Satoshi Nakamoto's early coins remain unbroken and that rushing is the real risk. He wants post-quantum signatures to be an option owners can choose, not a mandate, Bitcoin.com News reported.",
+      source: { name: "Bitcoin.com News", url: "https://news.bitcoin.com/featured/michael-saylor-warns-a-panicked-post-quantum-upgrade-could-endanger-bitcoin/" },
     },
   },
   schiff: {
@@ -189,6 +189,24 @@ export type MoverEvent = {
 export const MOVERS_REVIEWED_BY: string | null = PAGE_REVIEWS.movers;
 
 export const EVENTS: MoverEvent[] = [
+  {
+    slug: "saylor-orange-dot-for-christmas-2026-12",
+    person: "saylor",
+    platform: "X",
+    postedAt: "2026-12-20T12:53:51Z",
+    precision: "minute",
+    postUrl: "https://x.com/saylor/status/2134633377563341103",
+    summary: "On the Sunday before Christmas, Saylor shared Strategy's bitcoin purchase chart and suggested an orange dot for Christmas. On that chart, each orange dot marks a purchase. He did not confirm a deal or an amount.",
+    assets: ["BTC", "MSTR"],
+    hlCoin: "BTC",
+    reported: "ChainCatcher and PrimeXBT read the post as a hint at another purchase but did not report a price reaction. Bitcoin was volatile that Sunday: it rose to $47,500 and then fell to $45,900 within 50 minutes, Bitcoin Sistemi reported, with $26.4 million of short positions liquidated in an hour. None of these reports linked the move to the post.",
+    lesson: "The tracker post is a weekly habit, and the filing that usually follows on Monday holds the actual information. Two things happening on the same day does not mean one caused the other.",
+    sources: [
+      { name: "ChainCatcher", url: "https://www.chaincatcher.com/en/article/2314367" },
+      { name: "PrimeXBT", url: "https://primexbt.com/news/saylor-hints-at-another-strategy-bitcoin-buy-before-christmas-after-two-500-btc/" },
+      { name: "Bitcoin Sistemi", url: "https://en.bitcoinsistemi.com/sharp-movements-in-bitcoin-on-sunday-first-a-sudden-rise-then-a-sharp-drop/" },
+    ],
+  },
   {
     slug: "saylor-bitcoin-on-sale-200-week-average-2026-12",
     person: "saylor",

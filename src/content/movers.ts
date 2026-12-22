@@ -113,9 +113,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/CryptoHayes",
     focus: ["Macro", "Bitcoin", "Ethereum"],
     take: {
-      date: "2026-12-09",
-      text: "In a new essay, said bitcoin probably bottomed near $41,000 and that fears of AI breaking cryptography are overstated, suggesting AI labs such as Anthropic and OpenAI may be using the fear to win government support. He expects that support to come through rate cuts or renewed money printing, and said his trading orders bought Zcash during last week's sell-off, KuCoin News reported, citing Odaily.",
-      source: { name: "KuCoin News (Odaily)", url: "https://kucoin.com/news/flash/arthur-hayes-suggests-btc-may-have-bottomed-near-41-000-begins-buying-zec" },
+      date: "2026-12-19",
+      text: "On Kyle Chasse's YouTube channel, said he sees a window for crypto and other risk assets to rise until late February or early March 2027, citing renewed Fed Treasury bill purchases and a possible drawdown of the Treasury's cash account at the debt ceiling. He called a retest of $41,000 possible but unlikely, BloomingBit reported, citing Wu Blockchain.",
+      source: { name: "BloomingBit", url: "https://en.bloomingbit.io/feed/news/127084" },
     },
   },
   lee: {
@@ -127,9 +127,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/fundstrat",
     focus: ["Bitcoin", "Gold", "Ethereum"],
     take: {
-      date: "2026-12-07",
-      text: "Called the crypto sell-off over AI and quantum headlines a \"fire, ready, aim\" reaction and said Ethereum developers' post-quantum work now looks prescient, as BitMine added 8,623 ETH to hold 6,101,827 ETH, about 4.99% of supply, The Block reported.",
-      source: { name: "The Block", url: "https://theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927" },
+      date: "2026-12-21",
+      text: "Confirmed to CoinDesk that BitMine's 76-week run of ether purchases is over, after a final buy of 6,548 ETH took its holdings to 6,115,953 ETH, 5% of supply. He said the company's strategy now focuses on maximising stockholder value, with options including buybacks.",
+      source: { name: "CoinDesk", url: "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss" },
     },
   },
   alden: {

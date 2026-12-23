@@ -85,9 +85,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/saylor",
     focus: ["Bitcoin"],
     take: {
-      date: "2026-12-20",
-      text: "In an essay on X titled \"Satoshi's Armor and the Elliptic Horizon\", argued that 21,954 public keys tied to Satoshi Nakamoto's early coins remain unbroken and that rushing is the real risk. He wants post-quantum signatures to be an option owners can choose, not a mandate, Bitcoin.com News reported.",
-      source: { name: "Bitcoin.com News", url: "https://news.bitcoin.com/featured/michael-saylor-warns-a-panicked-post-quantum-upgrade-could-endanger-bitcoin/" },
+      date: "2026-12-21",
+      text: "Strategy, which he chairs, disclosed in an SEC filing that it bought 1,500 bitcoin for $68.3 million between 14 and 20 December, at an average of $45,551 each, funded by share sales. That took its holdings to 855,000 BTC, bought at an average of $75,340.",
+      source: { name: "Strategy 8-K filing (SEC)", url: "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526504333/mstr-20261221.htm" },
     },
   },
   schiff: {

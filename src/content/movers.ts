@@ -113,9 +113,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/CryptoHayes",
     focus: ["Macro", "Bitcoin", "Ethereum"],
     take: {
-      date: "2026-12-19",
-      text: "On Kyle Chasse's YouTube channel, said he sees a window for crypto and other risk assets to rise until late February or early March 2027, citing renewed Fed Treasury bill purchases and a possible drawdown of the Treasury's cash account at the debt ceiling. He called a retest of $41,000 possible but unlikely, BloomingBit reported, citing Wu Blockchain.",
-      source: { name: "BloomingBit", url: "https://en.bloomingbit.io/feed/news/127084" },
+      date: "2026-12-24",
+      text: "On episode 200 of the When Shift Happens podcast, said a bitcoin recovery to $70,000–$90,000 in the first quarter of 2027 is possible if the AI investment boom continues for now, but called it a final rebound rather than a new uptrend. He warned that a burst AI bubble could hit on the scale of 2008, with stocks and crypto falling together, KuCoin News reported.",
+      source: { name: "KuCoin News", url: "https://www.kucoin.com/news/flash/arthur-hayes-predicts-bitcoin-could-reach-70-000-90-000-in-q1-2027" },
     },
   },
   lee: {
@@ -189,6 +189,24 @@ export type MoverEvent = {
 export const MOVERS_REVIEWED_BY: string | null = PAGE_REVIEWS.movers;
 
 export const EVENTS: MoverEvent[] = [
+  {
+    slug: "schiff-sell-bitcoin-above-50000-christmas-2026-12",
+    person: "schiff",
+    platform: "X",
+    postedAt: "2026-12-25T13:00:17Z",
+    precision: "minute",
+    postUrl: "https://x.com/PeterSchiff/status/2136446935104098414",
+    summary: "With bitcoin near $50,000 on Christmas Day, Schiff told holders Santa had brought a rally and urged them not to miss the chance to sell above $50,000, as they may not get another.",
+    assets: ["BTC"],
+    hlCoin: "BTC",
+    reported: "Bitcoin Sistemi and ChainCatcher reported the post but did not link it to a price move, and Bitcoin Sistemi noted it contained no new price target or timeline. Ted Pillows' market report said bitcoin slipped from just above $50,200 to under $49,500 in about an hour in the early European afternoon and was down 0.8% on the day by evening, after roughly $9.5 billion of options expired that morning. None of these reports attributed the dip to the post.",
+    lesson: "A well-known critic repeating a long-held view at a round number is not new information. Options expiry and thin holiday liquidity are more likely explanations for a move on a day like this.",
+    sources: [
+      { name: "ChainCatcher", url: "https://www.chaincatcher.com/en/article/2315490" },
+      { name: "Bitcoin Sistemi", url: "https://en.bitcoinsistemi.com/bitcoin-surpasses-50-000-peter-schiff-issues-a-sell-call/" },
+      { name: "Ted Pillows market report", url: "https://tedpillows.substack.com/p/crypto-and-finance-market-report-c17" },
+    ],
+  },
   {
     slug: "saylor-orange-dot-for-christmas-2026-12",
     person: "saylor",

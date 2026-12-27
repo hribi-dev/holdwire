@@ -141,9 +141,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/LynAldenContact",
     focus: ["Macro", "Gold", "Bitcoin"],
     take: {
-      date: "2026-12-13",
-      text: "In her December newsletter, argued that the US is shifting towards state capitalism, with the government taking stakes in about 20 companies in two years, and expects deficits and gradual debasement to continue. She called liquid bearer assets such as gold and bitcoin structurally attractive, with volatility managed through position sizing.",
-      source: { name: "Lyn Alden newsletter", url: "https://lynalden.com/december-2026-newsletter" },
+      date: "2026-12-22",
+      text: "In a Bitcoin Magazine TV discussion with Nic Carter, said bitcoin is in \"wartime mode\" as developers work on a post-quantum upgrade. She leaned towards the Hashstone proposal, warned against rushed or buggy code, said she was very hesitant to propose a soft-fork timeline, and expects a well-vetted proposal in the first half of 2027, Bitcoin Magazine reported.",
+      source: { name: "Bitcoin Magazine", url: "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin" },
     },
   },
   pal: {

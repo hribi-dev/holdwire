@@ -127,9 +127,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/fundstrat",
     focus: ["Bitcoin", "Gold", "Ethereum"],
     take: {
-      date: "2026-12-21",
-      text: "Confirmed to CoinDesk that BitMine's 76-week run of ether purchases is over, after a final buy of 6,548 ETH took its holdings to 6,115,953 ETH, 5% of supply. He said the company's strategy now focuses on maximising stockholder value, with options including buybacks.",
-      source: { name: "CoinDesk", url: "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss" },
+      date: "2026-12-28",
+      text: "Said he expects 2027 to be a strong year for risk assets and has a sanguine outlook for ether, as BitMine reported spending about $27 million buying back 2 million of its own shares in a week. He called buybacks an attractive use of capital. BitMine said it holds 6,117,059 ETH, 5% of supply.",
+      source: { name: "Benzinga", url: "https://www.benzinga.com/crypto/cryptocurrency/26/12/64455715/tom-lee-predicts-a-strong-year-for-risk-assets-as-bitmine-buys-back-2m-shares" },
     },
   },
   alden: {

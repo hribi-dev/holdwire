@@ -85,9 +85,9 @@ export const PEOPLE: Record<PersonId, Person> = {
     profileUrl: "https://x.com/saylor",
     focus: ["Bitcoin"],
     take: {
-      date: "2026-12-21",
-      text: "Strategy, which he chairs, disclosed in an SEC filing that it bought 1,500 bitcoin for $68.3 million between 14 and 20 December, at an average of $45,551 each, funded by share sales. That took its holdings to 855,000 BTC, bought at an average of $75,340.",
-      source: { name: "Strategy 8-K filing (SEC)", url: "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526504333/mstr-20261221.htm" },
+      date: "2026-12-31",
+      text: "Posted \"I buy Bitcoin on every floor\" on X on New Year's Eve, restating Strategy's commitment days after Bloomberg reported it had paused bitcoin purchases to buy back preferred shares. Strategy's stock ended 2026 down 58%, 24/7 Wall St. reported.",
+      source: { name: "24/7 Wall St.", url: "https://247wallst.com/investing/2027/01/01/i-buy-bitcoin-on-every-floor-says-michael-saylor-strategy-stock-plunged-58-in-2026-as-bitcoins-slide-weighed-on-mstr/" },
     },
   },
   schiff: {
